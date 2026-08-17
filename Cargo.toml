@@ -1,0 +1,16 @@
+[package]
+name = "wlpaper"
+version = "0.1.0"
+edition = "2021"
+description = "osu!-style blurred, parallax wallpaper for Wayland"
+license = "GPL-3.0-or-later"
+
+[dependencies]
+sctk = { package = "smithay-client-toolkit", version = "0.19" }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif", "bmp"] }
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+
+[profile.release]
+lto = true
